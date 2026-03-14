@@ -1,5 +1,4 @@
 ---
-name: auto-improve-skills
 description: Automated skill improvement using binary evals, iterative mutation, and optional human-in-the-loop feedback
 user_invocable: true
 argument: "<skill-path-or-name> [--mode autonomous|hitl] [--iterations N]"
