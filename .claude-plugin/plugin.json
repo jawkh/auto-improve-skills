@@ -1,0 +1,6 @@
+{
+  "name": "auto-improve-skills",
+  "version": "0.1.0",
+  "description": "Automated skill improvement using binary evals, iterative mutation, and optional human-in-the-loop feedback. Inspired by Karpathy's autoresearch methodology.",
+  "author": "Jonathan"
+}
